@@ -1,0 +1,708 @@
+{
+  "type": "FeatureCollection",
+  "name": "synthetic_historical_city_footprints",
+  "coordinate_system": "local_metric_meters (SYNTHETIC ONLY)",
+  "note": "All polygons are synthetic data for testing and demonstration only.",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "W01",
+        "type": "wall",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              120,
+              0
+            ],
+            [
+              120,
+              8
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "W02",
+        "type": "wall",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0,
+              112
+            ],
+            [
+              120,
+              112
+            ],
+            [
+              120,
+              120
+            ],
+            [
+              0,
+              120
+            ],
+            [
+              0,
+              112
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "W03",
+        "type": "wall",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0,
+              12
+            ],
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              108
+            ],
+            [
+              0,
+              108
+            ],
+            [
+              0,
+              12
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "T01",
+        "type": "tower",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              52,
+              10
+            ],
+            [
+              68,
+              10
+            ],
+            [
+              68,
+              24
+            ],
+            [
+              52,
+              24
+            ],
+            [
+              52,
+              10
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "T02",
+        "type": "tower",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              52,
+              96
+            ],
+            [
+              68,
+              96
+            ],
+            [
+              68,
+              110
+            ],
+            [
+              52,
+              110
+            ],
+            [
+              52,
+              96
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "T03",
+        "type": "tower",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              102,
+              52
+            ],
+            [
+              116,
+              52
+            ],
+            [
+              116,
+              66
+            ],
+            [
+              102,
+              66
+            ],
+            [
+              102,
+              52
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "H01",
+        "type": "house",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16,
+              20
+            ],
+            [
+              34,
+              20
+            ],
+            [
+              34,
+              32
+            ],
+            [
+              16,
+              32
+            ],
+            [
+              16,
+              20
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "H02",
+        "type": "house",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16,
+              38
+            ],
+            [
+              30,
+              38
+            ],
+            [
+              30,
+              48
+            ],
+            [
+              16,
+              48
+            ],
+            [
+              16,
+              38
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "H03",
+        "type": "house",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16,
+              56
+            ],
+            [
+              28,
+              56
+            ],
+            [
+              28,
+              65
+            ],
+            [
+              16,
+              65
+            ],
+            [
+              16,
+              56
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "H04",
+        "type": "house",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16,
+              72
+            ],
+            [
+              26,
+              72
+            ],
+            [
+              26,
+              80
+            ],
+            [
+              16,
+              80
+            ],
+            [
+              16,
+              72
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "H05",
+        "type": "house",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              40,
+              32
+            ],
+            [
+              56,
+              32
+            ],
+            [
+              56,
+              44
+            ],
+            [
+              40,
+              44
+            ],
+            [
+              40,
+              32
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "H06",
+        "type": "house",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              40,
+              52
+            ],
+            [
+              54,
+              52
+            ],
+            [
+              54,
+              62
+            ],
+            [
+              40,
+              62
+            ],
+            [
+              40,
+              52
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "H07",
+        "type": "house",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              40,
+              70
+            ],
+            [
+              52,
+              70
+            ],
+            [
+              52,
+              80
+            ],
+            [
+              40,
+              80
+            ],
+            [
+              40,
+              70
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "H08",
+        "type": "house",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              68,
+              32
+            ],
+            [
+              84,
+              32
+            ],
+            [
+              84,
+              44
+            ],
+            [
+              68,
+              44
+            ],
+            [
+              68,
+              32
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "H09",
+        "type": "house",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              68,
+              52
+            ],
+            [
+              82,
+              52
+            ],
+            [
+              82,
+              62
+            ],
+            [
+              68,
+              62
+            ],
+            [
+              68,
+              52
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "H10",
+        "type": "house",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              68,
+              70
+            ],
+            [
+              78,
+              70
+            ],
+            [
+              78,
+              77
+            ],
+            [
+              68,
+              77
+            ],
+            [
+              68,
+              70
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OVL01",
+        "type": "house",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20,
+              22
+            ],
+            [
+              26,
+              22
+            ],
+            [
+              26,
+              28
+            ],
+            [
+              20,
+              28
+            ],
+            [
+              20,
+              22
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OVL02",
+        "type": "house",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              42,
+              34
+            ],
+            [
+              47,
+              34
+            ],
+            [
+              47,
+              39
+            ],
+            [
+              42,
+              39
+            ],
+            [
+              42,
+              34
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "BAD_SELF_INT",
+        "type": "house",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              88,
+              20
+            ],
+            [
+              98,
+              30
+            ],
+            [
+              98,
+              20
+            ],
+            [
+              88,
+              30
+            ],
+            [
+              88,
+              20
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TINY01",
+        "type": "house",
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90,
+              80
+            ],
+            [
+              91.5,
+              80
+            ],
+            [
+              91.5,
+              81.5
+            ],
+            [
+              90,
+              81.5
+            ],
+            [
+              90,
+              80
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+building_id,note,height_m,roof_type,confidence,source
+W01,南城墙合成记载高九米,9.0,flat,0.92,synthetic
+W02,北城墙合成记载高八点五米,8.5,flat,0.90,synthetic
+W03,西城墙仅有城墙形制线索,,flat,0.75,synthetic
+T01,南门城楼三层楼高十四米,14.0,xieshan,0.88,synthetic
+T02,北门城楼仅有城楼形制线索,,wudian,0.70,synthetic
+T03,东角楼三层楼无实测高度,,,0.68,synthetic
+H01,合成官署主厅高八米,8.0,xieshan,0.85,synthetic
+H02,合成二层楼商铺无高度记录,,xuanshan,0.65,synthetic
+H03,合成民居院落高四点二米,4.2,yingshan,0.82,synthetic
+H04,合成民居仅有民居形制无屋顶说明,,,0.60,synthetic
+H05,合成坊肆高五米无屋顶说明,5.0,,0.78,synthetic
+H06,合成大宅高六点五米,6.5,xuanshan,0.80,synthetic
